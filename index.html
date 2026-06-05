@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moon Bakaya Hazarika</title>
+    <meta
+      name="description"
+      content="Moon Bakaya Hazarika | Ph.D. candidate in Aerospace Engineering and Scientific Computing at the University of Michigan."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="site-mark" href="#top">Moon Bakaya Hazarika</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow" id="hero-tagline"></p>
+            <h1 id="hero-name"></h1>
+            <p class="hero-role" id="hero-role"></p>
+            <p class="hero-summary" id="hero-summary"></p>
+            <div class="hero-links" id="hero-links"></div>
+            <ul class="hero-pills" id="hero-pills"></ul>
+          </div>
+
+          <aside class="portrait-card">
+            <div class="portrait-frame">
+              <img
+                src="IMG_0548.JPG"
+                alt="Portrait of Moon Bakaya Hazarika"
+              />
+            </div>
+            <div class="portrait-note">
+              <span class="portrait-note-label">Currently</span>
+              <p id="current-focus"></p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="content-grid">
+          <div class="main-column">
+            <section class="panel" id="about">
+              <div class="section-heading">
+                <p class="section-kicker">About</p>
+                <h2>Research direction</h2>
+              </div>
+              <div id="about-content" class="stacked-copy"></div>
+              <div class="interest-cloud" id="research-interests"></div>
+            </section>
+
+            <section class="panel" id="research">
+              <div class="section-heading">
+                <p class="section-kicker">Research</p>
+                <h2>Selected highlights</h2>
+              </div>
+              <div class="card-list" id="research-highlights"></div>
+            </section>
+
+            <section class="panel" id="experience">
+              <div class="section-heading">
+                <p class="section-kicker">Experience</p>
+                <h2>Where I have built and learned</h2>
+              </div>
+              <div class="timeline" id="experience-list"></div>
+            </section>
+
+            <section class="panel" id="publications">
+              <div class="section-heading">
+                <p class="section-kicker">Publications</p>
+                <h2>Selected papers and posters</h2>
+              </div>
+              <div class="publication-list" id="publication-list"></div>
+            </section>
+          </div>
+
+          <aside class="side-column">
+            <section class="panel compact-panel">
+              <div class="section-heading">
+                <p class="section-kicker">Education</p>
+                <h2>Academic path</h2>
+              </div>
+              <div class="mini-list" id="education-list"></div>
+            </section>
+
+            <section class="panel compact-panel">
+              <div class="section-heading">
+                <p class="section-kicker">News</p>
+                <h2>Recent updates</h2>
+              </div>
+              <div class="news-list" id="news-list"></div>
+            </section>
+
+            <section class="panel compact-panel">
+              <div class="section-heading">
+                <p class="section-kicker">Skills</p>
+                <h2>Tools and methods</h2>
+              </div>
+              <div class="skills-groups" id="skills-groups"></div>
+            </section>
+
+            <section class="panel compact-panel" id="contact">
+              <div class="section-heading">
+                <p class="section-kicker">Contact</p>
+                <h2>Let’s connect</h2>
+              </div>
+              <div class="contact-block" id="contact-block"></div>
+            </section>
+
+            <section class="feature-banner" id="custom-message"></section>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <script src="site-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
