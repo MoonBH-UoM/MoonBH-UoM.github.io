@@ -16,8 +16,8 @@ Open `site-data.js` and edit these parts:
 
 - `profile.role`: subtitle under your name
 - `profile.summary`: main introduction paragraph on the homepage
-- `customMessage.heading` and `customMessage.body`: the highlighted personal text block near the top
-- `about`: longer background paragraphs
+- `customMessage.heading` and `customMessage.body`: the personal text block at the bottom of the right column
+- `about`: a short research and background paragraph
 - `news`: short updates
 - `researchHighlights`: featured research/project cards
 
