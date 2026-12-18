@@ -82,8 +82,7 @@ body::before {
 
 .site-mark,
 .site-nav a,
-.button-link,
-.contact-link {
+.button-link {
   text-decoration: none;
 }
 
@@ -104,8 +103,7 @@ body::before {
   font-size: 0.95rem;
 }
 
-.site-nav a:hover,
-.contact-link:hover {
+.site-nav a:hover {
   color: var(--text);
 }
 
@@ -125,13 +123,11 @@ body::before {
 
 .hero-copy {
   padding: 46px;
+  container-type: inline-size;
 }
 
-.eyebrow,
-.section-kicker,
 .portrait-note-label,
-.news-date,
-.contact-label {
+.news-date {
   color: var(--accent);
   text-transform: uppercase;
   letter-spacing: 0.18em;
@@ -151,21 +147,27 @@ body::before {
 }
 
 .hero h1 {
-  margin: 18px 0 18px;
-  font-size: clamp(3.1rem, 7vw, 6rem);
-  line-height: 0.95;
+  margin: 0 0 18px;
+  font-size: clamp(1.45rem, 4vw, 3.75rem);
+  font-size: clamp(1.25rem, 8.7cqi, 3.75rem);
+  line-height: 1.08;
   letter-spacing: -0.04em;
 }
 
 .hero-role {
-  margin: 0 0 18px;
+  margin: 0 0 4px;
   font-size: 1.15rem;
   line-height: 1.7;
   color: var(--text);
   max-width: 44rem;
 }
 
-.hero-summary,
+.hero-location {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
 .stacked-copy p,
 .info-card p,
 .timeline-item p,
@@ -209,7 +211,6 @@ body::before {
 }
 
 .hero-pill,
-.interest-pill,
 .skill-pill {
   padding: 8px 12px;
   border-radius: 999px;
@@ -254,7 +255,7 @@ body::before {
 }
 
 .feature-banner {
-  padding: 30px 34px;
+  padding: 24px;
 }
 
 .feature-banner h2 {
@@ -262,24 +263,53 @@ body::before {
   font-size: clamp(1.6rem, 3vw, 2.2rem);
 }
 
-.feature-banner p,
-.contact-row {
+.feature-banner p {
+  margin: 0;
   color: var(--muted);
-  line-height: 1.85;
+  line-height: 1.7;
 }
 
 .content-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(290px, 0.82fr);
+  align-items: start;
   gap: 28px;
   margin-top: 28px;
 }
 
-.main-column,
+#publications {
+  grid-column: 1 / -1;
+}
+
 .side-column {
   display: grid;
   gap: 28px;
-  align-content: start;
+}
+
+@media (width > 980px) {
+  #research {
+    grid-area: 1 / 1;
+  }
+
+  #news {
+    grid-area: 1 / 2;
+  }
+
+  #experience {
+    grid-area: 2 / 1;
+    align-self: stretch;
+  }
+
+  .side-column {
+    grid-area: 2 / 2;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #custom-message {
+    margin-top: auto;
+  }
 }
 
 .panel {
@@ -295,7 +325,7 @@ body::before {
 }
 
 .section-heading h2 {
-  margin: 10px 0 0;
+  margin: 0;
   font-size: clamp(1.55rem, 3vw, 2.35rem);
 }
 
@@ -305,8 +335,7 @@ body::before {
 .mini-list,
 .news-list,
 .timeline,
-.skills-groups,
-.contact-block {
+.skills-groups {
   display: grid;
   gap: 16px;
 }
@@ -317,13 +346,6 @@ body::before {
 .news-item p,
 .timeline-item p {
   margin: 0;
-}
-
-.interest-cloud {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 22px;
 }
 
 .timeline-top {
@@ -345,19 +367,6 @@ body::before {
   color: var(--text);
   font-weight: 700;
   margin-bottom: 8px;
-}
-
-.contact-row {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.contact-link,
-.contact-value {
-  color: var(--text);
-  font-weight: 600;
-  word-break: break-word;
 }
 
 @media (max-width: 980px) {
@@ -392,9 +401,5 @@ body::before {
   .portrait-card,
   .feature-banner {
     padding: 22px;
-  }
-
-  .hero h1 {
-    font-size: 2.95rem;
   }
 }

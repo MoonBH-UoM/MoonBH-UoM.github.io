@@ -30,10 +30,14 @@ const hideIfEmpty = (element, shouldHide) => {
 };
 
 const renderHero = () => {
-  byId("hero-tagline").textContent = content.profile.tagline;
   byId("hero-name").textContent = content.profile.name;
   byId("hero-role").textContent = content.profile.role;
-  byId("hero-summary").textContent = content.profile.summary;
+  byId("hero-location").textContent = content.profile.location;
+
+  const summary = byId("hero-summary");
+  content.profile.summary.trim().split(/\n\s*\n/).forEach((paragraph) => {
+    summary.appendChild(createNode("p", "", paragraph));
+  });
 
   const currentFocus = byId("current-focus");
   const portraitNote = currentFocus?.closest(".portrait-note");
@@ -70,18 +74,6 @@ const renderCustomMessage = () => {
   const heading = createNode("h2", "", content.customMessage.heading);
   const body = createNode("p", "", content.customMessage.body);
   banner.append(heading, body);
-};
-
-const renderAbout = () => {
-  const about = byId("about-content");
-  content.about.forEach((paragraph) => {
-    about.appendChild(createNode("p", "", paragraph));
-  });
-
-  const interests = byId("research-interests");
-  content.interests.forEach((item) => {
-    interests.appendChild(createNode("span", "interest-pill", item));
-  });
 };
 
 const renderResearch = () => {
@@ -176,22 +168,6 @@ const renderSkills = () => {
   });
 };
 
-const renderContact = () => {
-  const wrapper = byId("contact-block");
-  content.contact.forEach((item) => {
-    const row = createNode("div", "contact-row");
-    row.appendChild(createNode("span", "contact-label", item.label));
-
-    if (item.href) {
-      row.appendChild(createLink(item.value, item.href, "contact-link"));
-    } else {
-      row.appendChild(createNode("span", "contact-value", item.value));
-    }
-
-    wrapper.appendChild(row);
-  });
-};
-
 const setupRevealAnimation = () => {
   const items = document.querySelectorAll(
     ".hero-copy, .portrait-card, .feature-banner, .panel, .info-card, .timeline-item, .publication-item, .news-item, .mini-item, .skills-group"
@@ -219,12 +195,10 @@ const setupRevealAnimation = () => {
 
 renderHero();
 renderCustomMessage();
-renderAbout();
 renderResearch();
 renderExperience();
 renderPublications();
 renderNews();
 renderEducation();
 renderSkills();
-renderContact();
 setupRevealAnimation();

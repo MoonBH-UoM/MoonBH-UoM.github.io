@@ -15,9 +15,9 @@ This is a simple static website designed to be published as a GitHub Pages perso
 Open `site-data.js` and edit these parts:
 
 - `profile.role`: subtitle under your name
-- `profile.summary`: main introduction paragraph on the homepage
+- `profile.summary`: research and background below your designation; use a blank line to start a new paragraph
+- `profile.location`: location shown beneath your designation
 - `customMessage.heading` and `customMessage.body`: the personal text block at the bottom of the right column
-- `about`: a short research and background paragraph
 - `news`: short updates
 - `researchHighlights`: featured research/project cards
 

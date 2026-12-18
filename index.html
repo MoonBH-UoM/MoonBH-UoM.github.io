@@ -62,17 +62,16 @@
           <a href="#research">Research</a>
           <a href="#experience">Experience</a>
           <a href="#publications">Publications</a>
-          <a href="#contact">Contact</a>
         </nav>
       </header>
 
       <main id="top">
-        <section class="hero">
+        <section class="hero" id="about" aria-labelledby="hero-name">
           <div class="hero-copy">
-            <p class="eyebrow" id="hero-tagline"></p>
             <h1 id="hero-name"></h1>
             <p class="hero-role" id="hero-role"></p>
-            <p class="hero-summary" id="hero-summary"></p>
+            <p class="hero-location" id="hero-location"></p>
+            <div class="hero-summary stacked-copy" id="hero-summary"></div>
             <div class="hero-links" id="hero-links"></div>
             <ul class="hero-pills" id="hero-pills"></ul>
           </div>
@@ -92,45 +91,30 @@
         </section>
 
         <section class="content-grid">
-          <div class="main-column">
-            <section class="panel" id="about">
-              <div class="section-heading">
-                <p class="section-kicker">About</p>
-                <h2>Research focus</h2>
-              </div>
-              <div id="about-content" class="stacked-copy"></div>
-              <div class="interest-cloud" id="research-interests"></div>
-            </section>
+          <section class="panel" id="research">
+            <div class="section-heading">
+              <h2>Research highlights</h2>
+            </div>
+            <div class="card-list" id="research-highlights"></div>
+          </section>
 
-            <section class="panel" id="research">
-              <div class="section-heading">
-                <p class="section-kicker">Research</p>
-                <h2>Selected highlights</h2>
-              </div>
-              <div class="card-list" id="research-highlights"></div>
-            </section>
+          <section class="panel" id="experience">
+            <div class="section-heading">
+              <h2>Research and work experience</h2>
+            </div>
+            <div class="timeline" id="experience-list"></div>
+          </section>
 
-            <section class="panel" id="experience">
-              <div class="section-heading">
-                <p class="section-kicker">Experience</p>
-                <h2>Research and teaching</h2>
-              </div>
-              <div class="timeline" id="experience-list"></div>
-            </section>
-
-            <section class="panel" id="publications">
-              <div class="section-heading">
-                <p class="section-kicker">Publications</p>
-                <h2>Selected papers and posters</h2>
-              </div>
-              <div class="publication-list" id="publication-list"></div>
-            </section>
-          </div>
+          <section class="panel compact-panel" id="news">
+            <div class="section-heading">
+              <h2>Recent updates</h2>
+            </div>
+            <div class="news-list" id="news-list"></div>
+          </section>
 
           <aside class="side-column">
             <section class="panel compact-panel">
               <div class="section-heading">
-                <p class="section-kicker">Education</p>
                 <h2>Academic path</h2>
               </div>
               <div class="mini-list" id="education-list"></div>
@@ -138,30 +122,20 @@
 
             <section class="panel compact-panel">
               <div class="section-heading">
-                <p class="section-kicker">News</p>
-                <h2>Recent updates</h2>
-              </div>
-              <div class="news-list" id="news-list"></div>
-            </section>
-
-            <section class="panel compact-panel">
-              <div class="section-heading">
-                <p class="section-kicker">Skills</p>
                 <h2>Tools and methods</h2>
               </div>
               <div class="skills-groups" id="skills-groups"></div>
             </section>
 
-            <section class="panel compact-panel" id="contact">
-              <div class="section-heading">
-                <p class="section-kicker">Contact</p>
-                <h2>Let’s connect</h2>
-              </div>
-              <div class="contact-block" id="contact-block"></div>
-            </section>
-
             <section class="feature-banner" id="custom-message"></section>
           </aside>
+
+          <section class="panel" id="publications">
+            <div class="section-heading">
+              <h2>Selected papers and posters</h2>
+            </div>
+            <div class="publication-list" id="publication-list"></div>
+          </section>
         </section>
       </main>
     </div>

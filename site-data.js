@@ -3,18 +3,19 @@
 // multiple sentences without worrying about quote marks on each line.
 // The most useful fields are:
 // - profile.summary
+// - profile.location
 // - customMessage.heading
 // - customMessage.body
-// - about
 // - news
 // - researchHighlights
 window.siteContent = {
   profile: {
     name: "Moon Bakaya Hazarika",
-    tagline: "Numerical methods • Radiation hydrodynamics",
     role: "Ph.D. candidate in Aerospace Engineering and Scientific Computing, University of Michigan",
     summary:
-      `I develop numerical methods for hydrodynamics and multiphysics flows, with a focus on semi-discrete Active Flux schemes and radiation hydrodynamics.`,
+      `I develop numerical methods for multiphysics flows with Prof. Karthik Duraisamy in the Computational Aerosciences Lab. My current work on the semi-discrete Active Flux method examines solution reconstruction and how different formulations behave at low and high Mach numbers. I have extended the solver to support a Mie-Grüneisen equation of state and plan to build on it for multiphysics flows.
+
+My multiphysics research focuses on radiation hydrodynamics, including coupling multigroup radiation transport to fluid motion, improving opacity estimates through homogenization, and modeling turbulence-radiation coupling. I also have experience in parallel scientific computing and aerospace thermal analysis.`,
 //    currentFocus:
 //      "Developing active flux and coarse-grained radiation modeling approaches for large-scale, high-fidelity multiphysics simulation.",
     location: "Ann Arbor, Michigan, USA",
@@ -31,23 +32,11 @@ window.siteContent = {
 //    "Hypersonic flow modeling"
 //  ],
 
-  about: [
-    `I work with Prof. Karthik Duraisamy in Michigan's Computational Aerosciences Lab on numerical methods for coupled flows. My interests include reconstruction, general equations of state, radiation transport, and time integration. My background also includes aerospace thermal analysis and parallel scientific computing.`,
-//    "I enjoy problems that require both physical insight and careful numerical implementation, whether that means building transport solvers, improving stability properties of flux schemes, or making multiphysics workflows tractable at scale."
-  ],
-
   customMessage: {
     heading: "Apart from Research",
     body:
       `Outside research, I enjoy baking, swimming, reading, learning languages, long walks and hikes, and exploring world cuisines. I also care about STEM outreach and environmental preservation. I served as Secretary of Tau Beta Pi's Michigan Gamma Chapter in Fall 2025 and Winter 2026.`
   },
-
-  interests: [
-    "Finite volume methods",
-    "Radiation hydrodynamics",
-    "Multiphysics simulation",
-    "Scientific computing"
-  ],
 
   // NEWS ITEMS
   // Copy one block, paste it below, and change:
@@ -75,7 +64,7 @@ window.siteContent = {
     {
       title: "Semi-discrete Active Flux",
       text:
-        `Developing a Python solver for single-material hydrodynamics, studying reconstruction and low- and high-Mach behavior, and adding a Mie-Gruneisen equation of state.`
+        `Developing a Python solver for single-material hydrodynamics, studying reconstruction and low- and high-Mach behavior, and extending the solver for multiphysics. The solver now supports a Mie-Grüneisen equation of state.`
     },
     {
       title: "Radiation transport and hydrodynamics",
@@ -122,13 +111,13 @@ window.siteContent = {
       details:
         "Led office hours and tutorials for Introduction to Turbulent Flows."
     },
-//    {
-//      title: "Scientist/Engineer SC",
-//      place: "Indian Space Research Organization (VSSC)",
-//      date: "Sep 2019 - Aug 2022",
-//      details:
-//        "Performed thermal analysis and heat flux estimation for launch vehicles, hypersonic engine components, space systems, and electronics packages across missions including Gaganyaan, SSLV, NISAR, and RLV."
-//    },
+    {
+      title: "Scientist/Engineer SC",
+      place: "Vikram Sarabhai Space Centre (VSSC), ISRO",
+      date: "Sep 2019 - Aug 2022",
+      details:
+        "Estimated heat flux and analyzed thermal response for launch vehicles, spacecraft, and hypersonic engine components. Assessed thermal protection needs for missions and programs including Gaganyaan, SSLV, NISAR, and RLV."
+    }
   ],
 
   education: [
@@ -199,28 +188,6 @@ window.siteContent = {
     "Hazarika, Duraisamy, Cambier, Munafo, Panesi, and Jo. Coarse-Grained Modeling of Radiation Processes in Non-Equilibrium Laser-Induced Plasma. AIAA SciTech Forum, 2026.",
     "Chen, Hazarika, Bates, and Gamba. Slip Effect Correction for Propeller Blades on Martian Rotorcraft at Rarefied Atmospheric Conditions. AIAA SciTech Forum, 2025.",
     "Hazarika, Wang, Gamba, and Santangelo. Development of a Preliminary Design Methodology for Rotorcrafts in Martian Atmospheric Conditions and Experimental Validation of the Method. ASCEND 2023."
-  ],
-
-  contact: [
-    {
-      label: "Email",
-      value: "moonbh@umich.edu",
-      href: "mailto:moonbh@umich.edu"
-    },
-    {
-      label: "GitHub",
-      value: "github.com/MoonBH-UoM",
-      href: "https://github.com/MoonBH-UoM"
-    },
-    {
-      label: "LinkedIn",
-      value: "linkedin.com/in/moon-bakaya-hazarika",
-      href: "https://www.linkedin.com/in/moon-bakaya-hazarika"
-    },
-    {
-      label: "Location",
-      value: "Ann Arbor, Michigan, USA"
-    }
   ]
 };
 
@@ -251,9 +218,6 @@ EXPERIENCE ITEM
 
 PUBLICATION
 `Author 1, Author 2. Paper title. Venue, Year.`
-
-ABOUT PARAGRAPH
-`Write one paragraph about your background, current work, or interests.`
 
 CUSTOM MESSAGE
 customMessage: {
