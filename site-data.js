@@ -20,7 +20,7 @@ My multiphysics research focuses on radiation hydrodynamics, including coupling 
 //      "Developing active flux and coarse-grained radiation modeling approaches for large-scale, high-fidelity multiphysics simulation.",
     location: "Ann Arbor, Michigan, USA",
     email: "moonbh@umich.edu",
-    github: "https://github.com/MoonBH-UoM",
+    github: "https://github.com/moonbhazi",
     linkedin: "https://www.linkedin.com/in/moon-bakaya-hazarika",
     cv: "Moon_Bakaya_Hazarika_Resume_Long.pdf"
   },

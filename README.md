@@ -68,10 +68,7 @@ For `publications`, each entry is just one citation string:
 
 GitHub Pages user sites must use a repository named exactly `<account>.github.io`.
 
-Examples:
-
-- If your GitHub username is `moonbakayahazarika`, the repository must be `moonbakayahazarika.github.io`, and the site URL will be `https://moonbakayahazarika.github.io/`.
-- If your GitHub username is still `MoonBH-UoM`, the repository must be `MoonBH-UoM.github.io`, and the site URL will be `https://moonbh-uom.github.io/`.
+This site uses the [moonbhazi/moonbhazi.github.io repository](https://github.com/moonbhazi/moonbhazi.github.io) and is published at [moonbhazi.github.io](https://moonbhazi.github.io/).
 
 ### Recommended steps
 

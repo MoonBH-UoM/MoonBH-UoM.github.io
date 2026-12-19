@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://moonbh-uom.github.io/sitemap.xml
+Sitemap: https://moonbhazi.github.io/sitemap.xml
